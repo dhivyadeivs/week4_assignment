@@ -1,0 +1,20 @@
+Time: 2026-12-24 17:03:47
+Customer: Dhivya
+Question: Tell me about the return policy in the company
+----------------------------------------
+Time: 2026-12-24 17:06:34
+Customer: Mari
+Question: "Can I cancel my order after 3 hours?"
+----------------------------------------
+Time: 2026-12-24 17:07:40
+Customer: Ram
+Question: "What is the current weather in Chennai?"
+----------------------------------------
+Time: 2026-12-24 17:10:02
+Customer: Jack
+Question: "I ordered from India 1 hour ago—can I cancel it, and what is the current time in IST?"
+----------------------------------------
+Time: 2026-12-24 17:17:07
+Customer: ALice
+Question: "Do you offer cash on delivery or a phone number?"
+----------------------------------------
