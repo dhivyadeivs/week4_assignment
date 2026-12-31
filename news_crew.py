@@ -17,7 +17,7 @@ researcher = Agent(
         "You always verify stories via search and summarize the key facts clearly."
     ),
     tools=[search_tool],
-    #verbose=True,
+    verbose=True,
 )
 
 # Agent 2: Writer (CANNOT search the web)
@@ -29,7 +29,7 @@ writer = Agent(
         "you rely strictly on the notes handed to you by the Researcher."
     ),
     tools=[],
-    #verbose=True,
+    verbose=True,
 )
 
 # Task 1: Research today's top 3 tech news stories
