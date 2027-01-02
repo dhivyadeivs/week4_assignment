@@ -164,6 +164,7 @@ support_crew = Crew(
     agents=[assistant_agent, web_search_agent, entry_agent],
     tasks=[assistant_task, web_search_task, entry_task],
     process=Process.sequential,
+    memory=True,
     verbose=True,
     tracing=False
 )

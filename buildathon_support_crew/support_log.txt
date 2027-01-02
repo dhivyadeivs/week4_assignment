@@ -42,3 +42,19 @@ Answer 2 (Web Search): Here are some relevant links and information regarding wa
 4. **Amazon Device Warranty - Amazon Customer Service**: This page allows you to confirm the applicable warranty for devices purchased in another country. More information is available [here](https://www.amazon.in/gp/help/customer/display.html?nodeId=GSPQ9ZRJSLPPX4ST).
 
 These resources should help clarify the warranty policies for products sold on Amazon.in.
+
+==================================================
+Timestamp: 2027-01-02 19:09:15
+Query: What payment methods do you accept?
+Answer 1 (PDF RAG): We accept major credit and debit cards (Visa, Mastercard, American Express), UPI, net banking, and select digital wallets.
+Answer 2 (Web Search): Amazon.in accepts the following payment methods:
+
+1. Unified Payment Interface (UPI)
+2. Credit/Debit cards (Visa, Mastercard, American Express, and more)
+3. Amazon Pay Balance
+4. Amazon Pay Later
+5. Net Banking
+6. Easy Monthly Installments (EMI)
+7. Pay on Delivery (POD)
+
+For more details, you can visit the [Accepted Payment Methods - Amazon Customer Service](https://www.amazon.in/gp/help/customer/display.html?nodeId=GFBWMNXEPYVJAY9A).
