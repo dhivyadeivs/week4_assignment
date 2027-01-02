@@ -1,0 +1,44 @@
+
+==================================================
+Timestamp: 2027-01-02 07:59:10
+Query: Who pays for return shipping?
+Answer 1 (PDF RAG): Return shipping is free for defective or incorrect items. For change-of-mind returns, a flat shipping fee is deducted from your refund amount. [Page 2]
+Answer 2 (Web Search): According to the information found on Amazon India, the general policy regarding return shipping costs is as follows:
+
+1. **Buyer Responsibility**: Typically, the buyer is responsible for the return shipping costs, especially when the return is due to a buyer's change of mind or if they ordered the wrong item. [Source](https://sellercentral.amazon.in/seller-forums/discussions/t/5bcae31a-6d1b-4654-a495-a1a25c3c2724)
+
+2. **Refunds on Shipping Costs**: If the return is due to a seller's fault (for example, if the item was defective or not as described), the seller may be responsible for covering the return shipping costs. In such cases, the buyer may also receive a refund of the original shipping costs. [Source](https://sellercentral.amazon.in/seller-forums/discussions/t/48547fad-c82f-4351-ac9b-21b71af26460)
+
+3. **Free Returns**: In some cases, if the seller offers free returns, the return shipping may be covered by the seller. This is often indicated in the product listing. [Source](https://sellercentral.amazon.in/seller-forums/discussions/t/3bf6c4dc-1d15-4743-a6d1-b6ae3be5eb66)
+
+4. **Prepaid Return Labels**: When a return is initiated, Amazon may provide a prepaid return label, but the cost of return shipping is generally borne by the buyer unless specified otherwise. [Source](https://sellercentral.amazon.in/seller-forums/discussions/t/25ac8fa2-37e8-4d15-952a-ce68f494041c)
+
+For more specific cases or exceptions, it's advisable to check the return policy associated with the particular product or seller on Amazon.
+
+==================================================
+Timestamp: 2027-01-02 08:05:29
+Query: How do I reset my password?
+Answer 1 (PDF RAG): To reset your password, click "Forgot Password" on the login page, enter your registered email address, and follow the reset link sent to your inbox. The link expires after 1 hour. [Page 2]
+Answer 2 (Web Search): To reset your password on Amazon, follow these steps:
+
+1. Go to the [Password assistance page](https://www.amazon.in/ap/forgotpassword?openid.return_to=https%3A%2F%2Famazonpay.amazon.in%2Ftransactions%2Fhistory&prevRID=7SP26SN2DSH9EPT2S9NP&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=amzn_merchant_payments_mobile_in&openid.mode=checkid_setup&failedSignInCount=0&language=en_US&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&pageId=amzn_pay_in_mons_poc&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&shouldShowPersistentLabels=true).
+2. Enter the email address or mobile phone number associated with your Amazon account.
+3. Follow the on-screen instructions to reset your password.
+
+For more detailed instructions, you can also refer to the [Reset Your Password - Amazon Customer Service](https://www.amazon.in/gp/help/customer/display.html?nodeId=GH3NM2YWEFEL2CQ4) page.
+
+==================================================
+Timestamp: 2027-01-02 08:13:48
+Query: Do your products come with a warranty?
+Answer 1 (PDF RAG): Yes, all electronic items include a 1-year limited manufacturer warranty covering defects in materials and workmanship. Physical damage and water damage are not covered. [Page 3]
+Answer 2 (Web Search): Here are some relevant links and information regarding warranties for products on Amazon.in:
+
+1. **Frequently Asked Questions about Warranty**: This page provides information on how to avail warranty for your purchased products. You can find it [here](https://www.amazon.in/gp/help/customer/display.html?nodeId=Ts7lpDVCMmhh8hYKx2).
+
+2. **One-Year Limited Warranty for Amazon Devices**: If you purchase Amazon devices, they come with a one-year warranty against defects in materials and workmanship under ordinary consumer use. More details can be found [here](https://www.amazon.in/gp/help/customer/display.html?nodeId=201014520).
+
+3. **Frequently Asked Questions about Extended Warranty**: This page explains what an extended warranty is and how it replicates and extends the manufacturer's warranty on your product. You can read more [here](https://www.amazon.in/gp/help/customer/display.html?nodeId=TmPWu2FNK2UmzA8t27).
+
+4. **Amazon Device Warranty - Amazon Customer Service**: This page allows you to confirm the applicable warranty for devices purchased in another country. More information is available [here](https://www.amazon.in/gp/help/customer/display.html?nodeId=GSPQ9ZRJSLPPX4ST).
+
+These resources should help clarify the warranty policies for products sold on Amazon.in.
